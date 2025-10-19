@@ -1,0 +1,19 @@
+/*можно было обратиться ко всем тегам img{}*/
+/*Еслим ы пишем название кламсса, а потом названи тега, то обращаемся только к тегам которые вложены в класс*/
+
+.gallery img{
+  border-radius: 10px;
+  width: 200px;
+  transition: transform 0.3s;
+}
+.gallery img:hover{
+  transform: scale(1.05);
+}
+.gallery{
+  padding: 50px;
+}
+span{
+  font-size: 30px;
+  text-align: center;
+  display: block;/*из строчного в блочный*/
+}
